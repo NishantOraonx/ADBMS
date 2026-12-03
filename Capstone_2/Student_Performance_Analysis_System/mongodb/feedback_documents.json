@@ -1,0 +1,34 @@
+[
+  {
+    "student_roll_no": "2601940001",
+    "course_code": "CS101",
+    "rating": 5,
+    "feedback": "The practical examples made database concepts easier to understand.",
+    "submitted_at": "2026-11-15T10:30:00Z",
+    "sentiment": "positive"
+  },
+  {
+    "student_roll_no": "2601940002",
+    "course_code": "CS102",
+    "rating": 4,
+    "feedback": "Good teaching pace; would like more coding exercises.",
+    "submitted_at": "2026-11-16T11:00:00Z",
+    "sentiment": "positive"
+  },
+  {
+    "student_roll_no": "2601940003",
+    "course_code": "CS101",
+    "rating": 3,
+    "feedback": "Some topics need another revision session.",
+    "submitted_at": "2026-11-17T09:15:00Z",
+    "sentiment": "neutral"
+  },
+  {
+    "student_roll_no": "2601940008",
+    "course_code": "CS102",
+    "rating": 5,
+    "feedback": "Assignments helped me improve my programming skills.",
+    "submitted_at": "2026-11-18T12:10:00Z",
+    "sentiment": "positive"
+  }
+]
